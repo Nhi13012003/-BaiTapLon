@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Effective Java",
+    "author": "Joshua Bloch",
+    "isbn": "978-0134685991",
+    "category": "Công nghệ",
+    "description": "Best practices for Java programming language",
+    "publisher": "NXB Khoa học và Kỹ thuật",
+    "publishYear": 2018,
+    "pages": 416,
+    "language": "Tiếng Anh",
+    "copies": 5,
+    "available": 3,
+    "borrowed": 2,
+    "rating": 4.8,
+    "totalRatings": 124,
+    "totalBorrows": 89,
+    "status": "active"
+  },
+  {
+    "title": "Design Patterns",
+    "author": "Gang of Four",
+    "isbn": "978-0201633612",
+    "category": "Công nghệ",
+    "description": "Elements of Reusable Object-Oriented Software",
+    "publisher": "NXB Khoa học và Kỹ thuật",
+    "publishYear": 2019,
+    "pages": 395,
+    "language": "Tiếng Anh",
+    "copies": 4,
+    "available": 2,
+    "borrowed": 2,
+    "rating": 4.6,
+    "totalRatings": 98,
+    "totalBorrows": 67,
+    "status": "active"
+  }
+]
